@@ -1,0 +1,1 @@
+A digital heritage experience developed for a college Indian Knowledge Systems (IKS) project competition, complementing our physical 3D model of the Varanasi Ghats with interactive ghat information and a Digital Aarti featuring a rotating thali and traditional Aarti sounds.
